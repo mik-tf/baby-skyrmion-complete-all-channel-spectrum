@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-30. (DOI: [10.5281/zenodo.25774932](https://doi.org/10.5281/zenodo.25774932))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25774932.svg)](https://doi.org/10.5281/zenodo.25774932)
 
 This repository contains the manuscript, plain-language companion introduction, publication figures, standalone zero-`libm` strict-C99 MXCSR interval certifier, 50-digit `mpmath` cross-check, and standalone Lean 4.36.0 formalization of the `|k| >= 3` algebraic cutoff and conditional spectral assembly proving (together with the C99 certificate and analytic continuum proofs in `paper.md`) the complete all-channel (`k in Z`) linear spectral classification below continuum threshold `m^2 = 1/2` for the canonical charge-1 hedgehog baby Skyrmion (`alpha = 1`, `gamma = 1`).
 
@@ -44,7 +46,7 @@ make check-sums     # verify SHA-256 checksums in results/SHA256SUMS
 
 ## Cite as
 
-Michaël Perreault, *Complete Below-Threshold All-Channel Linear Spectrum and Certified Dipole Doublet of the Charge-1 Baby Skyrmion*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Complete Below-Threshold All-Channel Linear Spectrum and Certified Dipole Doublet of the Charge-1 Baby Skyrmion*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

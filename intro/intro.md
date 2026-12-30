@@ -28,7 +28,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35Q51 (primary); 35B35, 35P05, 65G40, 81T13 (secondary).
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774932](https://doi.org/10.5281/zenodo.25774932). This text is licensed under CC BY 4.0.*
 
 # A planar spin texture and a hidden threshold state {#sec.knot}
 

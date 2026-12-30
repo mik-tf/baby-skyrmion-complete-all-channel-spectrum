@@ -28,7 +28,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35Q51 (primary); 35B35, 35P05, 65G40, 81T13 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774932](https://doi.org/10.5281/zenodo.25774932). Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}{Proposition}
@@ -411,7 +411,7 @@ Two boundaries delimit the theorem. First, the quantitative enclosures are certi
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/baby-skyrmion-complete-all-channel-spectrum; the archived DOI is added in version 1.0.1. Running `./verify.sh` builds `-O0`, `-O2`, and UBSan+ASan certifiers, verifies zero FMA/hwsqrt/x87/`libm`, confirms 3-way parity on `--cert` and `--sabotage` (8/8 paired rejections), checks outward decimals (`--self-test`) and $50$-digit `mpmath`, runs Lean 4.36.0 (`lake build`, `leanchecker`, and `AxiomsCheck.lean`), and verifies `results/SHA256SUMS`.
+The code and data are archived at https://github.com/mik-tf/baby-skyrmion-complete-all-channel-spectrum (DOI: 10.5281/zenodo.25774932). Running `./verify.sh` builds `-O0`, `-O2`, and UBSan+ASan certifiers, verifies zero FMA/hwsqrt/x87/`libm`, confirms 3-way parity on `--cert` and `--sabotage` (8/8 paired rejections), checks outward decimals (`--self-test`) and $50$-digit `mpmath`, runs Lean 4.36.0 (`lake build`, `leanchecker`, and `AxiomsCheck.lean`), and verifies `results/SHA256SUMS`.
 
 # Use of AI {#sec.ai .unnumbered}
 
