@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying research paper, please cite it as below."
+title: "Baby Skyrmion Charge-1 Hedgehog (alpha = 1, gamma = 1): Complete All-Channel Spectrum and Dipole Certifier"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/mik-tf/baby-skyrmion-complete-all-channel-spectrum"
+keywords:
+  - baby Skyrmion
+  - Skyrme model
+  - linear stability
+  - all-channel spectrum
+  - dipole mode
+  - Dirichlet-to-Neumann map
+  - interval arithmetic
+  - Lean 4
+preferred-citation:
+  type: article
+  title: "Complete Below-Threshold All-Channel Linear Spectrum and Certified Dipole Doublet of the Charge-1 Baby Skyrmion"
+  authors:
+    - family-names: Perreault
+      given-names: Michaël
+      orcid: "https://orcid.org/0009-0003-0017-7658"
+      affiliation: Independent researcher
+  year: 2026
+  version: "1.0"

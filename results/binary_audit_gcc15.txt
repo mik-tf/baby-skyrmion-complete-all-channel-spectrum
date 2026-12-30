@@ -1,0 +1,18 @@
+=== GCC 15.2.0 (x86_64 Linux) ===
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+SOURCE_SHA256:
+655c29e1ff8fa7488f1be6691ca8720a4a1964a1146097e726054d8ab7640bb2  code/baby_skyrmion_common.h
+0aa39592edba148620700d7ed5777449c0dbe05ec3238d80769599a37413bd42  code/baby_skyrmion_coupled.h
+45214df096372b5c8f5dab2768b4d294204554782f9031e4e70e0a7226265ec6  code/baby_skyrmion_spectral.h
+378643072d58d60274ceb7b9864c48242890fe7a20991dd128fc24da49adcb21  code/cert_baby_skyrmion.c
+BINARY_AUDIT:
+code/cert_O0: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0 bad_math_sym=0
+code/cert_O2: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0 bad_math_sym=0
+code/cert_ub: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=1 bad_math_sym=0
+OUTPUT_SHA256:
+97ec0c2696c35e701ba546a19df6fdf6d6ecf1ce188461bb749c0ca50444fe8c  g15_cert_O0.txt
+97ec0c2696c35e701ba546a19df6fdf6d6ecf1ce188461bb749c0ca50444fe8c  g15_cert_O2.txt
+97ec0c2696c35e701ba546a19df6fdf6d6ecf1ce188461bb749c0ca50444fe8c  g15_cert_ub.txt
+79e39a6a396dc5530dbc39ae3c236fa8679c10ac6d47d4e070494269ae6085a0  g15_sab_O0.txt
+79e39a6a396dc5530dbc39ae3c236fa8679c10ac6d47d4e070494269ae6085a0  g15_sab_O2.txt
+79e39a6a396dc5530dbc39ae3c236fa8679c10ac6d47d4e070494269ae6085a0  g15_sab_ub.txt

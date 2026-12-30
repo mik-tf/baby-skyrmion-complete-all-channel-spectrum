@@ -1,0 +1,9 @@
+name = "baby_skyrmion_spectrum"
+version = "0.1.0"
+defaultTargets = ["BabySkyrmionSpectrum", "AxiomsCheck"]
+
+[[lean_lib]]
+name = "BabySkyrmionSpectrum"
+
+[[lean_lib]]
+name = "AxiomsCheck"

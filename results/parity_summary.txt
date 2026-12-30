@@ -1,0 +1,7 @@
+COMPILER_1: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+COMPILER_2: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+BINARY_AUDIT (GCC 13.3.0 and GCC 15.2.0): FMA=0 hwsqrt=0 x87=0 libm_elf=0 (all 3); libm_ldd=0 bad_math_sym=0 (cert_O0, cert_O2); libm_ldd=1 on cert_ub from ASan runtime
+PARITY_OK (GCC 13.3.0): -O0 == -O2 == UBSan+ASan byte-identical (--cert), SHA-256 97ec0c2696c35e701ba546a19df6fdf6d6ecf1ce188461bb749c0ca50444fe8c
+PARITY_OK (GCC 13.3.0): -O0 == -O2 == UBSan+ASan byte-identical (--sabotage, 8/8 paired tests, mask=0xff), SHA-256 79e39a6a396dc5530dbc39ae3c236fa8679c10ac6d47d4e070494269ae6085a0
+PARITY_OK (GCC 15.2.0): -O0 == -O2 == UBSan+ASan byte-identical (--cert), SHA-256 97ec0c2696c35e701ba546a19df6fdf6d6ecf1ce188461bb749c0ca50444fe8c
+PARITY_OK (GCC 15.2.0): -O0 == -O2 == UBSan+ASan byte-identical (--sabotage, 8/8 paired tests, mask=0xff), SHA-256 79e39a6a396dc5530dbc39ae3c236fa8679c10ac6d47d4e070494269ae6085a0

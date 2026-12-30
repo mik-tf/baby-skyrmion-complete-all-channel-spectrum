@@ -1,0 +1,33 @@
+{
+  "title": "Complete Below-Threshold All-Channel Linear Spectrum and Certified Dipole Doublet of the Charge-1 Baby Skyrmion",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/baby-skyrmion-complete-all-channel-spectrum",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We give a computer-assisted proof of the complete all-channel (k in Z) linear spectral classification below the continuum threshold m^2 = 1/2 for the canonical charge-1 hedgehog baby Skyrmion at alpha = 1, gamma = 1. Combining an order-10 origin dual Taylor-model chart on [0, 1/4], order-12 Lohner-QR integration, an asymptotic Bessel-exponential Banach contraction on [25, inf), and two-dimensional Krawczyk contraction at R_match = 6 certifies c_* in [1.4144982636104603, 1.4144982636132329] and c_inf in [3.6620365882533723, 3.6620365971038083] with f(0) = pi, 0 &lt; f &lt; pi on (0, inf), and f' &lt; 0 everywhere. Integrating cross-derivative terms by parts via the Schur-complement identity (1+q) - pq/(1+p) = (1+p+q)/(1+p) &gt;= 1 reduces all higher angular channels |k| &gt;= 3 to a pointwise matrix lower bound min_eig(B(r; 3)) &gt;= 1.728597 certified in C99 and lifted to all integers |k| &gt;= 3 in Lean 4.36.0. Lohner-QR shooting with exterior Riccati, Bessel Dirichlet-to-Neumann, and critical Hardy barriers proves Morse index 0, exact kernel dimension 3, zero unweighted L^2 bound states in (0, 1/2), and a unique dynamical k = 1 dipole doublet in [0.49934624, 0.49934636].</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "baby Skyrmion",
+    "Skyrme model",
+    "linear stability",
+    "all-channel spectrum",
+    "dipole mode",
+    "Dirichlet-to-Neumann map",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

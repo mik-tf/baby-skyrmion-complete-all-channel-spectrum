@@ -1,0 +1,22 @@
+Running 50-digit AD-Taylor Newton shooting for (c_*, c_inf)...
+  iter 0: |mismatch| = 3.2902409e-13
+  iter 1: |mismatch| = 3.4780727e-28
+  iter 2: |mismatch| = 3.6903281e-48
+50-digit c_*   = 1.4144982636118467826757464029203342
+50-digit c_inf = 3.6620365926374380076534686828456733
+C99 hex enclosure verification: PASS
+E_2/(4pi)  = 1.1203689403418834673481787
+E_4/(4pi)  = 0.51490950859245314945631602
+E_0/(4pi)  = 0.51490950859245314942917004
+E_tot/(4pi)= 2.1501879575267897662336647
+Derrick virial |E_4 - E_0|/E_0 = 5.27199e-20
+Topological charge Q           = 0.9999999999999999999976042654
+0- rotational zero mode max residual  = 2.67276e-51
+k=1 translation zero mode max residual= 4.27642e-50
+k=1 dyn dipole doublet omega_{1,1}^2 = 0.499346308540118154
+Binding energy m^2 - omega_{1,1}^2   = 0.00065369145988185
+C99 k=1 dipole doublet enclosure verification: PASS
+Naive R=30 Dirichlet k=1 crossings at E=1e-4: 1, at E=0.5: 1
+Naive R=30 Dirichlet second root E_dir,2(30) = 0.50138243274825
+Naive R=30 Dirichlet cutoff failure verification: PASS
+ALL MPMATH CROSS-CHECKS PASSED

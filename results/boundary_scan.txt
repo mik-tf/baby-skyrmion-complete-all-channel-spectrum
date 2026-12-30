@@ -1,0 +1,21 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Date: 2026-12-28
+Paper: baby-skyrmion-complete-all-channel-spectrum (Theorem 1 and Propositions 1-4)
+Status: PASS
+
+1. Coupling and normalization boundary (alpha = 1, gamma = 1, B = 1, m^2 = 1/2):
+   - Verified in eqs. (1)-(2) and Section 7 (Scope and consequences): results are strictly scoped to alpha = gamma = 1, B = 1 ("old" potential 1 - phi_3); other couplings [PSZ95b, WH00, PW04], higher charges B >= 2, and alternative potentials (e.g. 1 - phi_3^2) are explicitly excluded.
+2. Radial domain endpoints r -> 0^+ and r -> inf (Proposition 1):
+   - Origin chart s = r^2 in [0, 1/16] (r in [0, 1/4]): checked regular smoothness and strict positivity f'(r) < 0, 0 < f(r) < pi across 32 subintervals; verified Volterra denominator 1 + u(t)^2 S_1(t u(t)^2)^2 >= 1 and Banach contraction L_orig < 1/2.
+   - Tail chart r in [25, inf): checked missing j=1 second-derivative term 2 a_1 / R^3, verified weighted C_0^1 contraction delta(r) -> 0, and strict monotonicity margin m(w_{0,min} - delta_0) - (w'_{0,max} + delta_1) > 0 at r = 25 and for all r >= 25.
+   - Matching box X at R_match = 6: checked strict interior inclusion K(X) subset int(X) and Neumann preconditioner invertibility ||I - Y*J(X)||_inf <= 0.013827768 < 1 (Proposition 1 does not assert global uniqueness outside X).
+3. Principal ellipticity & null-Lagrangian boundary at r = 0 (Proposition 2):
+   - Checked g(0) = -c_*^2 approx -2.00 exceeds 1 in magnitude so pointwise Cauchy-Schwarz fails without integration by parts; resolved via rank-1 square plus covariant null-Lagrangian Omega_eta integrated by parts in smooth local orthonormal charts (E_1, E_2 on B_1(0) and e_1, e_2 on R^2 \ B_{1/2}(0)) on dense C_c^inf(R^2 \ {0}; T_{phi_0} S^2).
+   - Checked essential spectrum boundary sigma_ess(H) = sigma_ess(M_dyn^{-1} H) = [1/2, inf) via exterior parallel-transport frame F_1, F_2, local H^2 regularity, and exponential decay of H - H_0 on {|x| >= R}, avoiding pointwise H^1 metric bounds.
+4. Uniform angular-momentum cutoff boundary k = 2 vs |k| >= 3 (Proposition 3):
+   - Tested k = 2 pointwise matrix B(r; 2) and confirmed near-origin failure (min_r lambda_min(B(r; 2)) approx -0.6746 < 0; sabotage [S3] rejected).
+   - Tested k = 3 globally across [0, 1/4], [1/4, 25], and [25, inf) with corrected -r^2 p q term in eqs. (11)/(14): certified lambda_min(B(r; 3)) >= 1.728597 > 0, lifted to all |k| >= 3 by CutoffAlgebra.mat2_cutoff_all_nat in Lean 4.36.0.
+5. Continuum threshold & exterior DtN boundary E -> (1/2)^- for k = 1 (Proposition 4):
+   - Tested critical nu = 0 logarithmic Hardy identity on [25, inf) at E = 1/2: retained exact negative boundary trace term -|w_-(0)|^2/(2L) with L = 1000 so D_ext^-(25) has eigenvalue d_- approx -0.0005 < 0.
+   - Tested finite-box truncation failure at R = 30 in code/mpmath_crosscheck.py: E_dir,2(30) = 0.50138243 > 1/2 (missed dipole bound state), whereas test points E_- = 0.49934625 (0x1.ff549f94855dap-2) < omega_{1,1}^2 = 0.499346308540118154 < E_+ = 0.49934635 (0x1.ff54a64a82045p-2) < 1/2 hold inside the outward theorem bracket [0.49934624, 0.49934636] with strict binding margin >= 0.00065364.
+   - Tested all 8 paired control + single-target sabotage mutations [S1]..[S8] (`mask=0xff`).
